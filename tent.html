@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thakur Tent House & Mineral Water</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #0078D7, #00B4D8);
+      color: white;
+      padding: 40px;
+      text-align: center;
+    }
+    nav {
+      background: #222;
+      display: flex;
+      justify-content: center;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #00B4D8;
+    }
+    section {
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #0078D7;
+      margin-bottom: 20px;
+    }
+    .services {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      flex: 1;
+      min-width: 250px;
+      text-align: center;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background: #0078D7;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Thakur Tent House & Mineral Water</h1>
+    <p>Elegant Tents • Stylish DJ • Pure Water</p>
+    <h1>Pro- ANOOP THAKUR</h1>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+     <a href="#Order">Order</a>
+
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>हम प्रीमियम टेंट, लाइटिंग, डीजे सेवाओं और सुरक्षित मिनरल वाटर की आपूर्ति के साथ अविस्मरणीय कार्यक्रम आयोजित करने में विशेषज्ञ हैं।.</p>
+  </section>
+
+ <section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Tent Rentals</h3>
+      <p>Elegant tents for weddings, parties, and events.</p>
+    </div>
+    <div class="card">
+      <h3>Lighting & Decoration</h3>
+      <p>Beautiful lighting and decoration setups for any occasion.</p>
+    </div>
+    <div class="card">
+      <h3>DJ & Sound</h3>
+      <p>Professional DJ and sound system for unforgettable events.</p>
+    </div>
+    <div class="card">
+      <h3>Mineral Water Supply</h3>
+      <p>Pure and safe mineral water delivered for your events.</p>
+    </div>
+  </div>
+</section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="tent.jpg" alt="Tent Setup">
+      <img src="dj.jpg" alt="DJ Service">
+      <img src="water bottle.jpeg" alt="Mineral Water">
+      <img src="event.jpg" alt="Event Decoration">
+    </div>
+  </section>
+
+<section id="rates" style="padding:40px; background:#eef7ff; text-align:center;">
+  <h2>💧 Mineral Water Rates</h2>
+  <p>We provide clean and safe mineral water at affordable prices.</p>
+
+  <table style="margin:20px auto; border-collapse:collapse; width:70%; font-size:18px;">
+    <tr style="background:#0078D7; color:white;">
+      <th style="padding:12px; border:1px solid #ccc;">Quantity</th>
+      <th style="padding:12px; border:1px solid #ccc;">Rate (INR)</th>
+    </tr>
+    <tr>
+      <td style="padding:12px; border:1px solid #ccc;">1 Bottle (20L)</td>
+      <td style="padding:12px; border:1px solid #ccc;">₹20</td>
+    </tr>
+    <tr style="background:#f9f9f9;">
+      <td style="padding:12px; border:1px solid #ccc;">5 Bottles (20L each)</td>
+      <td style="padding:12px; border:1px solid #ccc;">₹100</td>
+    </tr>
+    <tr>
+      <td style="padding:12px; border:1px solid #ccc;">10 Bottles (20L each)</td>
+      <td style="padding:12px; border:1px solid #ccc;">₹200</td>
+    </tr>
+  </table>
+
+  <p style="margin-top:15px; font-size:16px; color:#333;">
+    🚚 Free delivery available within Hahaunj.
+  </p>
+</section>
+
+
+<section id="Order">
+  <h2>Join & Order</h2>
+  <p>Fill out the form below to book our services:</p>
+  
+  <form action="https://formspree.io/f/mojredow" method="POST" style="max-width:600px; margin:auto; background:#fff; padding:20px; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1);">
+    
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" required style="width:100%; padding:10px; margin:10px 0;"><br>
+    
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone" required style="width:100%; padding:10px; margin:10px 0;"><br>
+    
+    <label for="service">Select Service:</label><br>
+    <select id="service" name="service" required style="width:100%; padding:10px; margin:10px 0;">
+      <option value="tent">Tent Rental</option>
+      <option value="dj">DJ & Sound</option>
+      <option value="decoration">Decoration & Lighting</option>
+      <option value="water">Mineral Water Supply</option>
+    </select><br>
+    
+    <label for="date">Event Date:</label><br>
+    <input type="date" id="date" name="date" required style="width:100%; padding:10px; margin:10px 0;"><br>
+    
+    <label for="address">Event Address:</label><br>
+    <textarea id="address" name="address" rows="3" required style="width:100%; padding:10px; margin:10px 0;"></textarea><br>
+    
+    <button type="submit" style="background:#0078D7; color:white; padding:12px 20px; border:none; border-radius:5px; cursor:pointer;">Submit Order</button>
+  </form>
+</section>
+
+<section id="location" style="padding:40px; background:#f9f9f9; text-align:center;">
+  <h2>📍 Our Location</h2>
+  <p>We are located at Hathounj, Uttar Pradesh, India.</p>
+  
+  <!-- Google Maps Embed -->
+  <div style="margin-top:20px;">
+    <iframe 
+      src="https://www.google.com/maps.app.goo.gl/oedKmQAJ3DgPAQBN8"
+      width="600" 
+      height="400" 
+      style="border:0; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1);" 
+      allowfullscreen="" 
+      loading="lazy">
+    </iframe>
+  </div>
+</section>
+
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Hathaunj,Ballia, Uttar Pradesh, India</p>
+    <p>📞 +91-9305150426</p>
+    <p>✉️nitinkumargka@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Thakur Tent House & Mineral Water. All rights reserved.</p>
+  </footer>
+</body>
+</html>
